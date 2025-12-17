@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="menu_delete_selected" type="id" />
+    <item name="menu_send_selected_email" type="id" />
+</resources>
+
